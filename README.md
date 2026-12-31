@@ -11,17 +11,11 @@ CS undergrad at BITS Pilani Hyderabad, working towards AI/ML engineering. I buil
 ## Featured
 
 <!-- FEATURED:START -->
-### Galaxy Zoo: ViT + MAE
-Vision Transformer and masked autoencoder written from scratch in PyTorch, pre-trained without labels on Galaxy Zoo images and evaluated with a linear probe against a supervised baseline.
+### Grid navigation agent: deterministic and Bayesian
+A planner plus a Bayesian agent that reasons about hazards from noisy sensors. Includes a replay viewer and a live in-browser mode that runs the real Python agent with Pyodide.
 
-[Live demo](https://vit-galaxy-zoo-sy7vlckgssw7s9h9ykgvdy.streamlit.app/) · [Code](https://github.com/Adithya7664/VIT-Galaxy-Zoo)
-`PyTorch` `self-supervised learning` `computer vision` `transformers`
-
-### 2048 RL agent + in-game AI tutor
-Maskable PPO agent (Stable-Baselines3) for a Flutter 2048 game, with a FastAPI tutor that explains each suggested move in plain language and a watch-AI-play mode.
-
-[Live demo](https://adithya7664.github.io/2048_AI_Game/) · [Code](https://github.com/Adithya7664/2048_AI_Game)
-`reinforcement learning` `Flutter` `FastAPI` `Stable-Baselines3`
+[Live demo](https://adithya7664.github.io/CS_F407_2026_0144_0227_1257_1362_1365/) · [Code](https://github.com/Adithya7664/CS_F407_2026_0144_0227_1257_1362_1365)  
+`Python` `Bayesian inference` `search` `Pyodide`
 <!-- FEATURED:END -->
 
 ## Projects
@@ -56,7 +50,16 @@ Maskable PPO agent (Stable-Baselines3) for a Flutter 2048 game, with a FastAPI t
 ## Recent
 
 <!-- REPOS:START -->
-_Nothing public yet._
+- [**Exoplanet-Habitability-Website**](https://github.com/Adithya7664/Exoplanet-Habitability-Website) - A interactive website built on the data of exoplanets containing different visualization components and a 3D planet renderer to interact with  
+  <sub>Python · updated 2026-12-29</sub>
+- [**VIT-Galaxy-Zoo**](https://github.com/Adithya7664/VIT-Galaxy-Zoo)  
+  <sub>Python · updated 2026-11-22</sub>
+- [**BARC-GNN-Network-Project**](https://github.com/Adithya7664/BARC-GNN-Network-Project) - This is a machine learning project done on contingency analysis of power systems. It makes use of Graph Neural Networks, which also learns patterns and networks from the sorroundings.  
+  <sub>Jupyter Notebook · updated 2026-11-21</sub>
+- [**2048_AI_Game**](https://github.com/Adithya7664/2048_AI_Game) - 2048 game powered by ai with custom animations/themes/ui  
+  <sub>Dart · updated 2026-11-20</sub>
+- [**PyQt5-Photo-editor**](https://github.com/Adithya7664/PyQt5-Photo-editor) - A photo editor using pyqt5  
+  <sub>Python · updated 2026-11-19</sub>
 <!-- REPOS:END -->
 
 ## Stack
