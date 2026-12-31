@@ -56,6 +56,8 @@ Maskable PPO agent (Stable-Baselines3) for a Flutter 2048 game, with a FastAPI t
 ## Recent
 
 <!-- REPOS:START -->
+- [**Exoplanet_Habitability_Website_Render**](https://github.com/Adithya7664/Exoplanet_Habitability_Website_Render)  
+  <sub>updated 2026-12-31</sub>
 - [**Exoplanet-Habitability-Website**](https://github.com/Adithya7664/Exoplanet-Habitability-Website) - A interactive website built on the data of exoplanets containing different visualization components and a 3D planet renderer to interact with  
   <sub>Python · updated 2026-12-29</sub>
 - [**VIT-Galaxy-Zoo**](https://github.com/Adithya7664/VIT-Galaxy-Zoo)  
@@ -64,8 +66,6 @@ Maskable PPO agent (Stable-Baselines3) for a Flutter 2048 game, with a FastAPI t
   <sub>Jupyter Notebook · updated 2026-11-21</sub>
 - [**2048_AI_Game**](https://github.com/Adithya7664/2048_AI_Game) - 2048 game powered by ai with custom animations/themes/ui  
   <sub>Dart · updated 2026-11-20</sub>
-- [**PyQt5-Photo-editor**](https://github.com/Adithya7664/PyQt5-Photo-editor) - A photo editor using pyqt5  
-  <sub>Python · updated 2026-11-19</sub>
 <!-- REPOS:END -->
 
 ## Stack
