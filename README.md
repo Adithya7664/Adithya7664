@@ -11,11 +11,17 @@ CS undergrad at BITS Pilani Hyderabad, working towards AI/ML engineering. I buil
 ## Featured
 
 <!-- FEATURED:START -->
-### Grid navigation agent: deterministic and Bayesian
-A planner plus a Bayesian agent that reasons about hazards from noisy sensors. Includes a replay viewer and a live in-browser mode that runs the real Python agent with Pyodide.
+### Galaxy Zoo: ViT + MAE
+Vision Transformer and masked autoencoder written from scratch in PyTorch, pre-trained without labels on Galaxy Zoo images and evaluated with a linear probe against a supervised baseline.
 
-[Live demo](https://adithya7664.github.io/CS_F407_2026_0144_0227_1257_1362_1365/) · [Code](https://github.com/Adithya7664/CS_F407_2026_0144_0227_1257_1362_1365)  
-`Python` `Bayesian inference` `search` `Pyodide`
+[Live demo](https://vit-galaxy-zoo-sy7vlckgssw7s9h9ykgvdy.streamlit.app/) · [Code](https://github.com/Adithya7664/VIT-Galaxy-Zoo)  
+`PyTorch` `self-supervised learning` `computer vision` `transformers`
+
+### 2048 RL agent + in-game AI tutor
+Maskable PPO agent (Stable-Baselines3) for a Flutter 2048 game, with a FastAPI tutor that explains each suggested move in plain language and a watch-AI-play mode.
+
+[Live demo](https://adithya7664.github.io/2048_AI_Game/) · [Code](https://github.com/Adithya7664/2048_AI_Game)  
+`reinforcement learning` `Flutter` `FastAPI` `Stable-Baselines3`
 <!-- FEATURED:END -->
 
 ## Projects
